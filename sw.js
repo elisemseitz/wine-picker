@@ -1,4 +1,4 @@
-const C='wine-picker-v3';
+const C='wine-picker-v4';
 const files=['./','./index.html','./manifest.json'];
 self.addEventListener('install',event=>{
   event.waitUntil((async()=>{const cache=await caches.open(C);await cache.addAll(files.map(path=>new Request(path,{cache:'reload'})));await self.skipWaiting()})());
